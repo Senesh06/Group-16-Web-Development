@@ -38,24 +38,29 @@
       text-align: center;
       max-width: 680px;
       margin: 0 auto 40px;
+      background-image: linear-gradient(to top right, #0f2942, #1a436b);
+      color: white;
+      padding: 40px 24px;
+      border-radius: 12px;
+      box-shadow: 0 10px 25px rgba(15, 41, 66, 0.1);
     }
 
     .section-header h2 {
       font-size: 30px;
-      color: black;
-      margin-bottom: 10px;
+      color: white;
+      margin-bottom: 0;
     }
-
     
     .section-tag {
       display: inline-block;
-     
-      
+      background: rgba(255, 255, 255, 0.15);
+      color: #ffffff;
       font-weight: 600;
       font-size: 0.82rem;
       padding: 5px 14px;
       border-radius: 50px;
       margin-bottom: 12px;
+      border: 1px solid rgba(255, 255, 255, 0.2);
     }
 
     
