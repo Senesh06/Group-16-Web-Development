@@ -181,3 +181,14 @@ nav ul li a.active {
     backdrop-filter: blur(8px);
     box-shadow: 0 4px 15px rgba(0, 0, 0, 0.12);
 }
+
+footer {
+    text-align: center;
+    padding: 32px 20px;
+    margin-top: 60px;
+    color: #5b7080;
+    font-size: 14px;
+    background: rgba(255, 255, 255, 0.55);
+    backdrop-filter: blur(12px);
+    border-top: 1px solid rgba(255, 255, 255, 0.8);
+}
