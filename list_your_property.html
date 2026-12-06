@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RentMe - List Your Property</title>
+    <link rel="stylesheet" href="list_your_property.css">
+</head>
+<body>
+    <header>
+        <a href="index.html" class="logo">RentMe</a>
+        <nav>
+            <ul>
+                <li><a href="home.html">Home</a></li>
+                <li><a href="accommodation.html">Find Accommodation</a></li>
+                <li><a href="list-property.html" class="active">List Your Property</a></li>
+                <li><a href="sbout.html">About Us</a></li>
+                <li><a href="admin.html">Admin</a></li>
+                <li><a href="property.html">Property</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <div class="container">
+        <div class="form_box">
+            <h1>List Your Property</h1>
+            <p>Fill out the details below to publish your accommodation on RentMe.</p>
+
+            <form id="propertyForm">
+
+                <h3 class="section-title">1. Basic Information</h3>
+                
+                <div class="form-group">
+                    <label for="propTitle">Property Title *</label>
+                    <input type="text" id="propTitle" placeholder="e.g., Cozy 2-Bedroom Apartment near Campus" required>
+                </div>
+
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="propType">Property Type *</label>
+                        <select id="propType" required>
+                            <option value="Apartment">Apartment</option>
+                            <option value="House">House</option>
+                            <option value="Boarding Room">Boarding Room</option>
+                            <option value="Studio">Studio</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="propCity">City / Area *</label>
+                        <input type="text" id="propCity" placeholder="e.g., Colombo / Kandy" required>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label for="propAddress">Full Street Address *</label>
+                    <input type="text" id="propAddress" placeholder="Enter full address" required>
+                </div>
+
+                <h3 class="section-title">2. Rooms & Pricing</h3>
+
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="bedrooms">Bedrooms *</label>
+                        <input type="number" id="bedrooms" min="1" max="20" value="1" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="bathrooms">Bathrooms *</label>
+                        <input type="number" id="bathrooms" min="1" max="20" value="1" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="rentPrice">Monthly Rent (LKR) *</label>
+                        <input type="number" id="rentPrice" placeholder="e.g., 35000" required>
+                    </div>
+                </div>
+
+                <h3 class="section-title">3. Amenities</h3>
+                <div class="amenities-grid">
+                    <label><input type="checkbox" name="amenities" value="Wi-Fi"> Free Wi-Fi</label>
+                    <label><input type="checkbox" name="amenities" value="Parking"> Parking Space</label>
+                    <label><input type="checkbox" name="amenities" value="Air Conditioning"> Air Conditioning</label>
+                    <label><input type="checkbox" name="amenities" value="Furnished"> Fully Furnished</label>
+                    <label><input type="checkbox" name="amenities" value="Kitchen"> Shared/Private Kitchen</label>
+                    <label><input type="checkbox" name="amenities" value="Security"> 24/7 Security</label>
+                </div>
+
+                <h3 class="section-title">4. Description & Photo</h3>
+                
+                <div class="form-group">
+                    <label for="propDesc">Property Description *</label>
+                    <textarea id="propDesc" rows="4" placeholder="Describe your place, nearby bus stops, rules, etc..." required></textarea>
+                </div>
+
+                <div class="form-group">
+                    <label for="propImage">Upload Property Photo</label>
+                    <input type="file" id="propImage" accept="image/*">
+                </div>
+
+                <h3 class="section-title">5. Owner Contact Details</h3>
+                
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="ownerName">Your Name *</label>
+                        <input type="text" id="ownerName" placeholder="Full Name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="ownerPhone">Phone Number *</label>
+                        <input type="text" id="ownerPhone" placeholder="07X-XXXXXXX" required>
+                    </div>
+                </div>
+
+                <button type="submit" class="btn-submit">Submit Property Listing</button>
+            </form>
+        </div>
+
+        <div class="preview-box">
+            <h3 class="preview-heading">Live Listing Preview</h3>
+            <div class="preview-card">
+                <div class="preview-img" id="previewImgBox">
+                    No Image Selected
+                </div>
+                <div class="preview-details">
+                    <span class="badge" id="prevType">Apartment</span>
+                    <h4 class="preview-title" id="prevTitle">Your Property Title</h4>
+                    <p class="preview-location" id="prevCity">City / Area</p>
+                    
+                    <div class="preview-specs">
+                        <span>🛏️ <strong id="prevBeds">1</strong> Beds</span>
+                        <span>🚿 <strong id="prevBaths">1</strong> Baths</span>
+                    </div>
+
+                    <div class="preview-price">
+                        LKR <span id="prevPrice" class="price-amount">0</span> <span class="price-period">/ month</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2026 RentMe Accommodation Finder</p>
+    </footer>
+
+    <script src="list_your_propert.js"></script>
+
+</body>
+</html>
