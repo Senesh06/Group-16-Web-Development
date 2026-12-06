@@ -1,0 +1,121 @@
+    body {
+      font-family: 'Poppins', sans-serif;
+      background-color: var(--bg-light);
+      color: var(--text-dark);
+      line-height: 1.6;
+      overflow-x: hidden;
+    }
+
+    img {
+      max-width: 100%;
+      display: block;
+    }
+
+    a {
+      text-decoration: none;
+      color: inherit;
+    }
+
+    .container {
+      width: 92%;
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+
+    
+    
+    .section {
+      padding: 75px 0;
+    }
+
+    .section-header {
+      text-align: center;
+      max-width: 680px;
+      margin: 0 auto 40px;
+    }
+
+    .section-header h2 {
+      font-size: 30px;
+      color: black;
+      margin-bottom: 10px;
+    }
+
+    
+    .section-tag {
+      display: inline-block;
+     
+      
+      font-weight: 600;
+      font-size: 0.82rem;
+      padding: 5px 14px;
+      border-radius: 50px;
+      margin-bottom: 12px;
+    }
+
+    
+    .listings-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 26px;
+    }
+
+    .property-card {
+      background: white;
+      border-radius: 5px;
+      border: 1px black;
+      display: flex;
+      flex-direction: column;
+    }
+
+    
+
+    .card-image {
+      height: 215px;
+      background-color: #dbeafe;
+    }
+
+    .card-image img {
+      width: 100%;
+      height: 100%;
+      
+     
+    }
+
+
+    .card-body h3 {
+      font-size: 1.12rem;
+      color: black;
+      margin-bottom: 6px;
+    }
+
+    .price {
+      font-size: 20px;
+      font-weight: 700;
+      color: black;
+      margin-bottom: 14px;
+    }
+
+    .price span {
+      font-size: 10px;
+      font-weight: 400;
+      color: black;
+    }
+
+    .facilities-tags {
+      display: flex;
+      gap: 6px;
+      margin-bottom: 18px;
+    }
+
+    .facilities-tags span {
+     
+      color: black;
+      font-size:12px;
+      font-weight: 500;
+      padding: 4px 10px;
+      border-radius: 6px;
+    }
+
+    .card-footer {
+      margin-top: auto;
+    }
