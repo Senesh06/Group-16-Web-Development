@@ -4,21 +4,31 @@
         <meta charset="UTF-8">
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
         <title>RentMate – Student Accommodation Finder | University of Ruhuna</title>
-        <link rel="stylesheet" href="styles.css">
+        <link rel="stylesheet" href="admin.css">
 
         
     </head>
 
     <body>
-            <header>
-                
-            </header>
+        <header>
+        <a href="index.html" class="logo">RentMe</a>
+        <nav>
+            <ul>
+                <li><a href="home.html">Home</a></li>
+                <li><a href="accommodation.html">Find Accommodation</a></li>
+                <li><a href="list-property.html">List Your Property</a></li>
+                <li><a href="sbout.html">About Us</a></li>
+                <li><a href="admin.html" class="active">Admin</a></li>
+                <li><a href="property.html">Property</a></li>
+            </ul>
+        </nav>
+    </header>
 
 
         <main class="admin">
             <div class="page-banner">
                 <div id="admin-header">
-                    <h1>Admin Moderation Panel</h1><br>
+                    <h1>Admin Moderation Panel</h1>
                     <p>Review student-reported accommodation listings to keep RentMate accurate and reliable.</p>
                 </div>
             </div>
@@ -39,13 +49,13 @@
                                 <th>Status</th>
                                 <th>Action</th>
                             </tr>
-                            <tr><td><b>Sample Old Boarding (Demo)</b></td>
+                            <tr id="row1"><td><b>Sample Old Boarding (Demo)</b></td>
                                 <td>Matara</td>
                                 <td>Rent price updated by owner</td>
                                 <td><span class="status-pending">Pending Review</span></td>
                                 <td><button id="dismiss">Dismiss</button><br><button id="remove">Remove Listing</button></td>
                             </tr>
-                        <table>
+                        </table>
 
                     </div>
 
@@ -54,10 +64,19 @@
             </div>
 
         </main>
-
         <footer>
-
+        <p>&copy; 2026 RentMe Accommodation Finder</p>
         </footer>
+        <script>
+            document.getElementById("dismiss").onclick=dismiss;
+            function dismiss(){
+                document.getElementById("row1").innerHTML=""
+            }
 
+            document.getElementById("remove").onclick=dismiss;
+            function dismiss(){
+                document.getElementById("row1").innerHTML=""
+            }
+        </script>
     </body>
     </html>
