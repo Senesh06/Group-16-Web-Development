@@ -1,0 +1,199 @@
+    * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+    
+    body {
+      font-family: 'Poppins', sans-serif;
+      background-color: var(--bg-light);
+      color: var(--text-dark);
+      line-height: 1.6;
+      overflow-x: hidden;
+    }
+
+    img {
+      max-width: 100%;
+      display: block;
+    }
+
+    a {
+      text-decoration: none;
+      color: inherit;
+    }
+
+    .container {
+      width: 92%;
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+
+    
+    
+    .section {
+      padding: 75px 0;
+    }
+
+    .section-header {
+      text-align: center;
+      max-width: 680px;
+      margin: 0 auto 40px;
+      background-image: linear-gradient(to top right, #0f2942, #1a436b);
+      color: white;
+      padding: 40px 24px;
+      border-radius: 12px;
+      box-shadow: 0 10px 25px rgba(15, 41, 66, 0.1);
+    }
+
+    .section-header h2 {
+      font-size: 30px;
+      color: white;
+      margin-bottom: 0;
+    }
+    
+    .section-tag {
+      display: inline-block;
+      background: rgba(255, 255, 255, 0.15);
+      color: #ffffff;
+      font-weight: 600;
+      font-size: 0.82rem;
+      padding: 5px 14px;
+      border-radius: 50px;
+      margin-bottom: 12px;
+      border: 1px solid rgba(255, 255, 255, 0.2);
+    }
+
+    
+    .listings-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 26px;
+    }
+
+    .property-card {
+      background: white;
+      border-radius: 5px;
+      border: 1px black;
+      display: flex;
+      flex-direction: column;
+    }
+
+    
+
+    .card-image {
+      height: 215px;
+      background-color: #dbeafe;
+    }
+
+    .card-image img {
+      width: 100%;
+      height: 100%;
+      
+     
+    }
+
+
+    .card-body h3 {
+      font-size: 1.12rem;
+      color: black;
+      margin-bottom: 6px;
+    }
+
+    .price {
+      font-size: 20px;
+      font-weight: 700;
+      color: black;
+      margin-bottom: 14px;
+    }
+
+    .price span {
+      font-size: 10px;
+      font-weight: 400;
+      color: black;
+    }
+
+    .facilities-tags {
+      display: flex;
+      gap: 6px;
+      margin-bottom: 18px;
+    }
+
+    .facilities-tags span {
+     
+      color: black;
+      font-size:12px;
+      font-weight: 500;
+      padding: 4px 10px;
+      border-radius: 6px;
+    }
+
+    .card-footer {
+      margin-top: auto;
+    }
+
+    header {
+    background: rgba(22, 49, 68, 0.82);
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.16);
+    padding: 18px 6%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 10px 30px rgba(22, 49, 68, 0.14);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.logo {
+    color: #ffffff;
+    font-size: 25px;
+    font-weight: 800;
+    text-decoration: none;
+    letter-spacing: -0.5px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    align-items: center;
+    gap: 28px;
+}
+
+nav ul li a {
+    color: rgba(255, 255, 255, 0.85);
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 500;
+    transition: color 0.2s ease;
+}
+
+nav ul li a:hover {
+    color: #ffffff;
+}
+
+nav ul li a.active {
+    color: #ffffff;
+    background: rgba(255, 255, 255, 0.22);
+    border: 1px solid rgba(255, 255, 255, 0.35);
+    padding: 10px 22px;
+    border-radius: 50px;
+    font-weight: 600;
+    backdrop-filter: blur(8px);
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.12);
+}
+
+footer {
+    text-align: center;
+    padding: 32px 20px;
+    margin-top: 60px;
+    color: #5b7080;
+    font-size: 14px;
+    background: rgba(255, 255, 255, 0.55);
+    backdrop-filter: blur(12px);
+    border-top: 1px solid rgba(255, 255, 255, 0.8);
+}

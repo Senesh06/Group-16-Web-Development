@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RentMe - Student Accommodation Finder | University of Ruhuna</title>
+    <link rel="stylesheet" href="home.css">
+</head>
+<body>
+
+
+    <header>
+        <a href="index.html" class="logo">RentMe</a>
+        <nav>
+            <ul>
+                <li><a href="home.html" class="active">Home</a></li>
+                <li><a href="accommodation.html">Find Accommodation</a></li>
+                <li><a href="list_your_property.html">List Your Property</a></li>
+                <li><a href="About_Us.html">About Us</a></li>
+                <li><a href="admin.html">Admin</a></li>
+               
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+
+        
+        <section id="hero">
+            <div class="hero-text">
+                <span class="section-tag">For University of Ruhuna Students</span>
+                <h1>Find Your Perfect Student Room in Matara</h1>
+                <p>
+                    Compare transparent LKR prices, check study facilities and contact
+                    landlords directly. Safe, simple and 100% free for students.
+                </p>
+
+                
+                <form id="quickSearch">
+                    <label for="areaSelect">Choose an area:</label>
+                    <select id="areaSelect">
+                        <option value="all">All Areas</option>
+                        <option value="Wellamadama">Wellamadama</option>
+                        <option value="Matara">Matara Town</option>
+                        <option value="Walgama">Walgama</option>
+                        <option value="Kamburugamuwa">Kamburugamuwa</option>
+                    </select>
+                    <button type="submit" class="btn-primary">Search Rooms</button>
+                </form>
+                <p id="searchMessage"></p>
+            </div>
+
+            <div class="hero-image">
+                <img src="aboutus.jpg" alt="Students outside their accommodation" width="500" height="350">
+            </div>
+        </section>
+
+        
+        <section id="stats">
+            <div class="stats-row">
+                <div class="box">
+                    <h3>150+</h3>
+                    <p>Verified Rooms</p>
+                </div>
+                <div class="box">
+                    <h3>4</h3>
+                    <p>Campus Zones</p>
+                </div>
+                <div class="box">
+                    <h3>100%</h3>
+                    <p>Free for Students</p>
+                </div>
+            </div>
+        </section>
+
+        
+        <section id="how-it-works">
+            <div class="section-header">
+                <span class="section-tag">How It Works</span>
+                <h2>Find a Place in 3 Easy Steps</h2>
+            </div>
+            <div class="steps-row">
+                <div class="step">
+                    <h3>1. Search</h3>
+                    <p>Browse rooms, annexes and boarding places near the university.</p>
+                </div>
+                <div class="step">
+                    <h3>2. Compare</h3>
+                    <p>Check the rent, distance from campus and facilities like Wi-Fi and water.</p>
+                </div>
+                <div class="step">
+                    <h3>3. Contact</h3>
+                    <p>Call the owner directly. No brokers and no commission.</p>
+                </div>
+            </div>
+        </section>
+
+        
+        <section id="zones">
+            <div class="section-header">
+                <span class="section-tag">Campus Zones</span>
+                <h2>Areas We Cover Around the University</h2>
+            </div>
+            <div class="zones-row">
+                <div class="zone">
+                    <h3>Wellamadama</h3>
+                    <p>Closest to the main complex. Great for walking to lectures.</p>
+                </div>
+                <div class="zone">
+                    <h3>Matara Town</h3>
+                    <p>Close to shops, buses and the railway station.</p>
+                </div>
+                <div class="zone">
+                    <h3>Walgama</h3>
+                    <p>Quiet surroundings with budget-friendly boarding places.</p>
+                </div>
+                <div class="zone">
+                    <h3>Kamburugamuwa</h3>
+                    <p>Peaceful study rooms a short ride from campus.</p>
+                </div>
+            </div>
+        </section>
+
+        
+        <section id="featured">
+            <div class="section-header">
+                <span class="section-tag">Featured Rooms</span>
+                <h2>Popular Places Right Now</h2>
+            </div>
+            <div class="featured-grid">
+
+                <article class="property-card">
+                    <img src="https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?auto=format&amp;fit=crop&amp;w=800&amp;q=80" alt="Ocean Villa Student Annex" width="300">
+                    <div class="card-body">
+                        <p class="card-meta">Wellamadama | 400m from Uni</p>
+                        <h3>Ocean Villa Student Annex</h3>
+                        <p class="price">LKR 14,500 <span>/ month</span></p>
+                        <p>Wi-Fi, Water, Electricity, Furniture</p>
+                    </div>
+                </article>
+
+                <article class="property-card">
+                    <img src="https://images.unsplash.com/photo-1513694203232-719a280e022f?auto=format&amp;fit=crop&amp;w=800&amp;q=80" alt="Ruhuna Gate Resident" width="300">
+                    <div class="card-body">
+                        <p class="card-meta">Wellamadama | 250m from Uni</p>
+                        <h3>Ruhuna Gate Resident</h3>
+                        <p class="price">LKR 6,500 <span>/ month</span></p>
+                        <p>Wi-Fi, Water, Electricity, Furniture</p>
+                    </div>
+                </article>
+
+                <article class="property-card">
+                    <img src="https://images.unsplash.com/photo-1502672260266-1c1ef2d93688?auto=format&amp;fit=crop&amp;w=800&amp;q=80" alt="Lotus Student Hostel" width="300">
+                    <div class="card-body">
+                        <p class="card-meta">Matara | 2.2 km from Uni</p>
+                        <h3>Lotus Student Hostel</h3>
+                        <p class="price">LKR 8,500 <span>/ month</span></p>
+                        <p>Wi-Fi, Water, Electricity, Attached Bath</p>
+                    </div>
+                </article>
+
+            </div>
+            <p class="view-all"><a href="accommodation.html">View all accommodation &rarr;</a></p>
+        </section>
+
+        
+        <section id="why-us">
+            <div class="section-header">
+                <span class="section-tag">Why RentMe</span>
+                <h2>Built for Students, by Students</h2>
+            </div>
+            <ul class="why-list">
+                <li><strong>Transparent prices:</strong> every rent is shown in LKR, with no hidden fees.</li>
+                <li><strong>Verified listings:</strong> reported or outdated places are removed by our moderators.</li>
+                <li><strong>Direct contact:</strong> talk to the owner without any broker in between.</li>
+                <li><strong>Study-friendly:</strong> filter by facilities such as Wi-Fi, water and furniture.</li>
+            </ul>
+        </section>
+
+        
+        <section id="landlord-cta">
+            <h2>Own a Room or Annex Near the University?</h2>
+            <p>List your property for free and reach hundreds of students looking for a place to stay.</p>
+            <a href="list_your_property.html" class="btn-primary">List Your Property</a>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2026 RentMe Accommodation Finder</p>
+    </footer>
+
+   
+    <script>
+        
+        var form = document.getElementById("quickSearch");
+        var message = document.getElementById("searchMessage");
+
+        
+        form.onsubmit = function (event) {
+            event.preventDefault();   
+
+            var area = document.getElementById("areaSelect").value;
+
+            if (area === "all") {
+                message.innerHTML = "Showing all areas...";
+            } else {
+                message.innerHTML = "Searching rooms in " + area + "...";
+            }
+
+           
+            setTimeout(function () {
+                window.location.href = "accommodation.html?area=" + area;
+            }, 1000);
+        };
+    </script>
+
+</body>
+</html>
